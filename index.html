@@ -15,12 +15,12 @@ body{background:#12001f;color:#fff;padding-bottom:90px}
 .fill{background:#fff;height:100%;width:62%}
 .sec{padding:6px 16px}.sec h3{text-align:center;font-size:15px;letter-spacing:1px}.sec p{text-align:center;font-size:10px;opacity:.7;margin-bottom:10px}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.c1{background:linear-gradient(135deg,#FF6B00,#FF2E63);border-radius:14px;padding:14px 8px;text-align:center}
-.c2{background:linear-gradient(135deg,#FF2E8A,#B537F2);border-radius:14px;padding:14px 8px;text-align:center}
-.c3{background:linear-gradient(135deg,#6A5CFF,#3A7BFF);border-radius:14px;padding:14px 8px;text-align:center}
+.c1{background:linear-gradient(135deg,#FF6B00,#FF2E63);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer}
+.c2{background:linear-gradient(135deg,#FF2E8A,#B537F2);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer}
+.c3{background:linear-gradient(135deg,#6A5CFF,#3A7BFF);border-radius:14px;padding:14px 8px;text-align:center;cursor:pointer}
 .c1 b,.c2 b,.c3 b{font-size:15px;display:block;line-height:1.3}.c1 small,.c2 small,.c3 small{font-size:9px;opacity:.85}
 .grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px}
-.s1,.s2,.s3,.s4{border-radius:14px;padding:14px 8px;text-align:center;font-size:12px;font-weight:bold;line-height:1.4}
+.s1,.s2,.s3,.s4{border-radius:14px;padding:14px 8px;text-align:center;font-size:12px;font-weight:bold;line-height:1.4;cursor:pointer}
 .s1{background:linear-gradient(135deg,#FF7A00,#FFC700);color:#000}.s2{background:linear-gradient(135deg,#FF2E8A,#FF5CA8)}.s3{background:linear-gradient(135deg,#3A7BFF,#00D4FF)}.s4{background:linear-gradient(135deg,#FF6B00,#FF2E63)}
 .s1 span,.s2 span,.s3 span,.s4 span{font-size:22px}
 .card{background:#1E1E2E;border-radius:16px;padding:14px;margin:12px 16px}
@@ -34,11 +34,11 @@ input,select{width:100%;padding:11px;border:none;border-radius:10px;margin:6px 0
 </style>
 </head>
 <body>
-<div class="top"><div><b>⭐ WINARSA<br>STUDIO 7</b><br><small>WEDDING ORGANIZER - V6 KLIK PAKET</small></div><div style="font-size:22px">🌙 👤</div></div>
+<div class="top"><div><b>⭐ WINARSA<br>STUDIO 7</b><br><small>WEDDING ORGANIZER - V7 SEMUA BISA DIKLIK</small></div><div style="font-size:22px">🌙 👤</div></div>
 <div id="home">
 <div class="level"><p>⭐ LEVEL 24</p><h2>CREATIVE PLANNER</h2><p>Tap task buat nambah XP 🎮</p><div class="bar"><div class="fill"></div></div><p style="text-align:right">XP <span id="xpTxt">1,250</span> / 2,000</p></div>
-<div class="sec"><h3>✦ OVERVIEW ✦</h3><p>today is on fire 🔥</p><div class="grid3"><div class="c1">📅<b>Booking<br>5</b><small>Active Bookings</small></div><div class="c2">🏰<b>Wedding<br>Schedule<br>3 This Week</b><small>Sat - 28 Sep</small></div><div class="c3">🏛️<b>Pendapatan<br>Rp 12.5J</b><small>+24%</small></div></div></div>
-<div class="sec"><h3>✦ SERVICES ✦</h3><p>tap to manage</p><div class="grid4"><div class="s1" onclick="sh('booking')"><span>📷</span><br>Photography<br>4<small><br>Galeri →</small></div><div class="s2" onclick="sh('booking')"><span>🎥</span><br>Cinematography<br>2<small><br>Harga →</small></div><div class="s3" onclick="sh('booking')"><span>📢</span><br>WO<br>1<small><br>Booking →</small></div><div class="s4" onclick="sh('booking')"><span>🎪</span><br>EO<br>1<small><br>Booking →</small></div></div></div>
+<div class="sec"><h3>✦ OVERVIEW ✦</h3><p>tap kotak buat buka 👇</p><div class="grid3"><div class="c1" onclick="go('booking')">📅<b>Booking<br>5</b><small>Active Bookings</small></div><div class="c2" onclick="go('schedule')">🏰<b>Wedding<br>Schedule<br>3 This Week</b><small>Sat - 28 Sep</small></div><div class="c3" onclick="go('wallet')">🏛️<b>Pendapatan<br>Rp 12.5J</b><small>+24%</small></div></div></div>
+<div class="sec"><h3>✦ SERVICES ✦</h3><p>tap to manage</p><div class="grid4"><div class="s1" onclick="go('booking')"><span>📷</span><br>Photography<br>4<small><br>Galeri →</small></div><div class="s2" onclick="go('booking')"><span>🎥</span><br>Cinematography<br>2<small><br>Harga →</small></div><div class="s3" onclick="go('booking')"><span>📢</span><br>WO<br>1<small><br>Booking →</small></div><div class="s4" onclick="go('booking')"><span>🎪</span><br>EO<br>1<small><br>Booking →</small></div></div></div>
 <div class="card"><div style="display:flex;justify-content:space-between"><b>☰ TODAY'S TASKS</b><span id="taskCount" style="color:#FF2E8A;font-size:12px">8/10 Completed</span></div><div id="tasks"></div></div>
 </div>
 <div id="booking" class="hidden"><div class="card"><h3>📅 Booking Baru</h3><p style="font-size:12px;opacity:.8">Klik paket buat liat dapat apa saja 👇</p><input id="nm" placeholder="Nama Pengantin"><input id="tgl" type="date"><select id="lay"><option>WO</option><option>EO</option><option>Photography</option><option>Cinematography</option></select><h4 style="margin-top:10px">Pilih Paket:</h4>
@@ -46,7 +46,7 @@ input,select{width:100%;padding:11px;border:none;border-radius:10px;margin:6px 0
 <div class="pkg sel" onclick="pilih(this,7500000,'PAKET GOLD')"><b>○ PAKET GOLD - Rp 7.500.000 ⭐ PALING LARIS</b><br><small>Klik buat liat isinya 👇</small><div class="detail">✅ Semua di Paket Hemat<br>✅ Prewedding 1 Lokasi (Foto + Video)<br>✅ Album Foto 30 Halaman + Bingkai 2<br>✅ Video Full Acara + Teaser Reels<br>✅ 2 Fotografer + 1 Videografer<br>✅ Free Konsultasi Konsep</div></div>
 <div class="pkg" onclick="pilih(this,15000000,'PAKET PLATINUM')"><b>○ PAKET PLATINUM - Rp 15.000.000 💎</b><br><small>Klik buat liat isinya 👇</small><div class="detail">✅ Semua di Paket Gold<br>✅ Full Wedding Organizer (WO)<br>✅ MUA Pengantin + 2 Orang<br>✅ Dekor Pelaminan + Bunga<br>✅ MC + Sound System<br>✅ Album Premium 40 Halaman + Galeri Online<br>✅ 2 Fotografer + 2 Videografer + Drone</div></div>
 <p>Total: <b id="tot">Rp 7.500.000</b></p><button class="btn" onclick="waOrder()">KIRIM KE WHATSAPP</button></div></div>
-<div id="schedule" class="hidden"><div class="card"><h3>📅 Schedule</h3><p>⭐ Wed 20 Des 2026 - Full Wedding - Aulia & Rafi</p><p>⭐ Sat 20 Des 2026 - Prewedding - Putri</p></div></div>
+<div id="schedule" class="hidden"><div class="card"><h3>📅 Schedule</h3><p>⭐ Wed 20 Des 2026 - Full Wedding - Aulia & Rafi</p><p>⭐ Sat 20 Des 2026 - Prewedding - Putri</p><p style="margin-top:10px"><button class="btn" onclick="go('booking')">+ Booking Baru</button></p></div></div>
 <div id="wallet" class="hidden"><div class="card"><h3>💰 Wallet</h3><h2>Rp 12.500.000</h2><p>+24% vs last month</p><p>--------------------------------</p><p>✅ DP Sari & Dimas - Rp 5.000.000</p><p>✅ Lunas Aulia & Rafi - Rp 3.500.000</p></div></div>
 <div id="profile" class="hidden"><div class="card" style="text-align:center"><h2>Bayu S. Winarsa</h2><p>Owner Winarsa Studio 7</p><p>Banyumas - Jawa Tengah</p><p>WA: 0823-2343-5357</p><button class="btn" onclick="window.open('https://wa.me/6282323435357')">💬 CHAT WHATSAPP</button></div></div>
 <div class="nav"><div class="a" onclick="sh('home',this)"><span>🏠</span>Home</div><div onclick="sh('booking',this)"><span>📅</span>Booking</div><div onclick="sh('schedule',this)"><span>🗓️</span>Schedule</div><div onclick="sh('wallet',this)"><span>💰</span>Wallet</div><div onclick="sh('profile',this)"><span>👤</span>Profile</div></div>
@@ -57,6 +57,7 @@ let done=[1,1,1,1,1,1,1,1,0,0];
 function renderTask(){let h="";tasks.forEach((t,i)=>{h+=`<div class="task ${done[i]?'done':''}" onclick="taskDoneFn(${i})"><span>${done[i]?'✅':'⬜'} ${t}</span><span>+50 XP</span></div>`});document.getElementById('tasks').innerHTML=h;document.getElementById('taskCount').innerText=taskDone+"/10 Completed";}
 function taskDoneFn(i){if(done[i])return;done[i]=1;taskDone++;xp+=50;document.getElementById('xpTxt').innerText=xp.toLocaleString('id-ID');document.querySelector('.fill').style.width=(xp/2000*100)+"%";renderTask();alert('Mantap! +50 XP');}
 function sh(id,el){['home','booking','schedule','wallet','profile'].forEach(x=>document.getElementById(x).classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav div').forEach(d=>d.classList.remove('a'));if(el)el.classList.add('a');window.scrollTo(0,0);}
+function go(id){let idx={home:0,booking:1,schedule:2,wallet:3,profile:4}[id];let btns=document.querySelectorAll('.nav div');sh(id,btns[idx]);}
 function pilih(el,harga,nama){document.querySelectorAll('.pkg').forEach(p=>p.classList.remove('sel'));el.classList.add('sel');curHarga=harga;curPaket=nama;document.getElementById('tot').innerText="Rp "+harga.toLocaleString('id-ID');}
 function waOrder(){var nc=document.getElementById('nm').value;var tg=document.getElementById('tgl').value;var ly=document.getElementById('lay').value;if(!nc){alert('Isi nama dulu!');return;}var msg="Halo WINARSA! Mau booking:%0A- Nama: "+nc+"%0A- Tanggal: "+tg+"%0A- Layanan: "+ly+"%0A- Paket: "+curPaket+"%0A- Total: Rp "+curHarga.toLocaleString('id-ID');window.open("https://wa.me/6282323435357?text="+encodeURIComponent(msg));}
 renderTask();
